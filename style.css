@@ -1,0 +1,109 @@
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: aliceblue;
+}
+
+:root {
+    --shadowColor: #bbbbbb83;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    background-image: url(media/koltonwyland0061_pindown.io_1785702335.jpg);
+    background-size: cover;
+}
+
+.input {
+    display: flex;
+    flex-direction: column;
+    background: #ffffff20;
+    width: 40vw;
+    margin-top: 5vh;
+    height: 26vh;
+    justify-content: center;
+    align-items: center;
+    gap: 10%;
+    border-radius: 100px;
+    border-width: 1px;
+    box-shadow: 5px 5px 10px 5px var(--shadowColor);
+}
+
+.input input {
+    width: 80%;
+    padding-left: 10px;
+    font-size: 20;
+    border-radius: 10px;
+    height: 25%;
+    border: hidden;
+    background: #bbbbbb83;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    transition: 500ms;
+}
+
+.input button {
+    width: 30%;
+    height: 20%;
+    border-radius: 100px;
+    border-width: 1px;
+    border-style: hidden;
+    font-weight: bold;
+    font-size: 15;
+    background: transparent;
+    font-size: larger;
+    transition: 0.5s;
+}
+
+.input input:focus {
+    background: #38353583;
+    outline-color: #ffffff20;
+}
+
+.input input:hover:not(:focus) {
+    background: #736f6f83;
+    transition: 0.5s;
+}
+
+.input button:hover {
+    transform: scale(1.2);
+    font-weight: bolder;
+    border-style: solid;
+    border-color: aliceblue;
+}
+
+
+.result {
+
+    width: 40vw;
+    margin-top: 2vh;
+    height: 60vh;
+    background: #ffffff20;
+    overflow-y: auto;
+    box-shadow: 5px 5px 10px 5px var(--shadowColor);
+    border-radius: 100px;
+    border-width: 1px;
+    box-sizing: border-box;
+    scrollbar-width: none;
+    overflow-wrap: anywhere;
+
+}
+
+.result li {
+    list-style-type: none;
+    font-size: large;
+    font-weight: 600;
+
+}
+
+.result ul {
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+.result h2 {
+    justify-self: center;
+}
